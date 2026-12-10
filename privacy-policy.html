@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Scout</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f1219;
+      --surface: #171b24;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f5f9;
+      --muted: #98a2b3;
+      --accent: #f5a642;
+      --emerald: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px 72px;
+      background:
+        radial-gradient(80% 40% at 50% 0%, rgba(245, 166, 66, 0.09), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 36px 38px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 18px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.7);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: -0.03em;
+    }
+    .updated {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    h2 {
+      margin: 28px 0 8px;
+      font-size: 17px;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+    p, li {
+      color: #d0d6e2;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      font-size: 13px;
+      color: var(--accent);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      main { padding: 26px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><span class="dot"></span>Scout</div>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: December 2026</p>
+
+    <p>Scout is a browser extension that blocks ads locally in your browser. We do not collect, transmit, sell, or share your personal data or browsing history.</p>
+
+    <h2>Data we collect</h2>
+    <p><strong>None.</strong> Scout has no user accounts, no telemetry, no analytics, and no remote tracking servers. Your browsing activity, blocked-request counts, and paused sites never leave your device.</p>
+
+    <h2>Local storage</h2>
+    <p>Scout uses <code>chrome.storage.local</code> solely on your device to store:</p>
+    <ul>
+      <li>Compiled cosmetic hiding selectors and cached filter list files.</li>
+      <li>Filter update timestamps and metadata (such as ETag headers) to avoid unnecessary downloads.</li>
+      <li>Sites you choose to pause via Chrome's local <code>declarativeNetRequest</code> rules.</li>
+    </ul>
+
+    <h2>Network requests</h2>
+    <p>To keep ad-blocking rules current, Scout periodically fetches public plain-text filter lists from the following third-party sources using anonymous requests (no cookies, no referrer header):</p>
+    <ul>
+      <li><a href="https://easylist.to/">EasyList</a> (<code>easylist.to</code>)</li>
+      <li><a href="https://github.com/uBlockOrigin/uAssets">uBlock Origin Filter Lists</a> (<code>raw.githubusercontent.com</code>)</li>
+      <li><a href="https://pgl.yoyo.org/adservers/">Peter Lowe's Ad and Tracking Server List</a> (<code>pgl.yoyo.org</code>)</li>
+    </ul>
+    <p>These filter lists are parsed strictly into declarative browser network rules and CSS selectors. Scout never downloads or executes remote JavaScript code.</p>
+
+    <h2>Permissions</h2>
+    <p>Scout requests website access (<code>http://*/*</code> and <code>https://*/*</code>) only to apply local ad-blocking rules, hide ad placeholders on pages you visit, and download the filter lists listed above.</p>
+
+    <h2>Changes &amp; contact</h2>
+    <p>If this policy changes, the updated version will be published at this URL. For questions or support, please use the support contact listed on the Scout store page.</p>
+  </main>
+</body>
+</html>
